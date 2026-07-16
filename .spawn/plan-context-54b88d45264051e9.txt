@@ -1,0 +1,99 @@
+DISCOVER_PLAN_CONTEXT
+issue_title:
+I want the landing page to show information about the project greener, not about nuxt ui. See the readme.md
+
+focus:
+landing page content update
+
+detected_stack:
+unknown
+
+available_or_likely_commands:
+No standard command detected; use check_command for likely local executables.
+
+manifest_files:
+- README.md
+- frontend/package.json
+
+git_status:
+M .spawn/base_sha
+
+compact_structure:
+| .gitignore
+| LICENSE
+| README.md
+| > backend
+   | backend/.gitattributes
+   | backend/build.gradle.kts
+   | > backend/gradle
+      | > backend/gradle/wrapper
+   | backend/gradlew
+   | backend/gradlew.bat
+   | backend/settings.gradle.kts
+   | > backend/src
+      | > backend/src/main
+         | > backend/src/main/java
+            | > backend/src/main/java/br
+         | > backend/src/main/resources
+            | backend/src/main/resources/application.yaml
+      | > backend/src/test
+         | > backend/src/test/java
+            | > backend/src/test/java/br
+| > frontend
+   | frontend/.editorconfig
+   | > frontend/.github
+      | > frontend/.github/workflows
+         | frontend/.github/workflows/ci.yml
+   | frontend/.gitignore
+   | frontend/LICENSE
+   | frontend/README.md
+   | > frontend/app
+      | frontend/app/app.config.ts
+      | frontend/app/app.vue
+      | > frontend/app/assets
+         | > frontend/app/assets/css
+      | > frontend/app/components
+      | > frontend/app/pages
+   | frontend/bun.lock
+   | frontend/eslint.config.mjs
+   | frontend/nuxt.config.ts
+   | frontend/package.json
+   | frontend/pnpm-workspace.yaml
+   | > frontend/public
+      | frontend/public/favicon.ico
+   | frontend/renovate.json
+   | frontend/tsconfig.json
+
+issue_keywords:
+- about
+- greener
+- information
+- landing
+- not
+- nuxt
+- page
+- project
+- readme
+- see
+- show
+- want
+
+candidate_relevant_files:
+- README.md relevance_score=1
+- frontend/README.md relevance_score=1
+- frontend/app/pages/index.vue relevance_score=1
+- frontend/nuxt.config.ts relevance_score=1
+- backend/build.gradle.kts relevance_score=0
+- backend/src/main/resources/application.yaml relevance_score=0
+- frontend/.github/workflows/ci.yml relevance_score=0
+- frontend/app/app.config.ts relevance_score=0
+- frontend/package.json relevance_score=0
+- frontend/pnpm-workspace.yaml relevance_score=0
+- frontend/renovate.json relevance_score=0
+- frontend/tsconfig.json relevance_score=0
+
+planner_guidance:
+- Use this context to produce WORK_ORDER.
+- Prefer exact relative paths from candidate_relevant_files and compact_structure.
+- If more detail is needed, batch read files with read_files.
+- Stop discovery once Files to create, Files to edit, implementation steps, and validation steps are clear.
