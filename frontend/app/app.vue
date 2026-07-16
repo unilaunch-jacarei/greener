@@ -1,4 +1,4 @@
-<script setup>
+<script setup lang="ts">
 useHead({
   meta: [
     { name: 'viewport', content: 'width=device-width, initial-scale=1' }
@@ -7,12 +7,12 @@ useHead({
     { rel: 'icon', href: '/favicon.ico' }
   ],
   htmlAttrs: {
-    lang: 'en'
+    lang: 'pt-BR'
   }
 })
 
-const title = 'Nuxt Starter Template'
-const description = 'A production-ready starter template powered by Nuxt UI. Build beautiful, accessible, and performant applications in minutes, not hours.'
+const title = 'Projeto — Construa o futuro com performance'
+const description = 'Uma plataforma moderna e completa para criar aplicações web escaláveis. Design elegante, desempenho excepcional e uma experiência de desenvolvimento que você vai amar.'
 
 useSeoMeta({
   title,
@@ -26,20 +26,33 @@ useSeoMeta({
 
 <template>
   <UApp>
+    <!-- Header minimalista sem TemplateMenu -->
     <UHeader>
       <template #left>
         <NuxtLink to="/">
           <AppLogo class="w-auto h-6 shrink-0" />
         </NuxtLink>
+      </template>
 
-        <TemplateMenu />
+      <template #center>
+        <nav class="hidden sm:flex items-center gap-8 text-sm font-medium">
+          <NuxtLink to="/#features" class="text-muted hover:text-foreground transition-colors">
+            Recursos
+          </NuxtLink>
+          <NuxtLink to="/#testimonials" class="text-muted hover:text-foreground transition-colors">
+            Depoimentos
+          </NuxtLink>
+          <NuxtLink to="/#cta" class="text-muted hover:text-foreground transition-colors">
+            Contato
+          </NuxtLink>
+        </nav>
       </template>
 
       <template #right>
         <UColorModeButton />
 
         <UButton
-          to="https://github.com/nuxt-ui-templates/starter"
+          to="https://github.com"
           target="_blank"
           icon="i-simple-icons-github"
           aria-label="GitHub"
@@ -52,26 +65,5 @@ useSeoMeta({
     <UMain>
       <NuxtPage />
     </UMain>
-
-    <USeparator icon="i-simple-icons-nuxtdotjs" />
-
-    <UFooter>
-      <template #left>
-        <p class="text-sm text-muted">
-          Built with Nuxt UI • © {{ new Date().getFullYear() }}
-        </p>
-      </template>
-
-      <template #right>
-        <UButton
-          to="https://github.com/nuxt-ui-templates/starter"
-          target="_blank"
-          icon="i-simple-icons-github"
-          aria-label="GitHub"
-          color="neutral"
-          variant="ghost"
-        />
-      </template>
-    </UFooter>
   </UApp>
 </template>
