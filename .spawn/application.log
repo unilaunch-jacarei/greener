@@ -1,0 +1,17 @@
+$ nuxt dev --port "3000"
+│
+●  Nuxt 4.4.8 (with Nitro 2.13.4, Vite 7.3.6 and Vue 3.5.39)
+[get-port] Unable to find an available port (tried 3000 on host "localhost"). Using alternative port 3002.
+
+  ➜ Local:    http://localhost:3002/
+  ➜ Network:  use --host to expose
+
+  ➜ DevTools: press Shift + Alt + D in the browser (v3.2.4)
+
+ℹ Nuxt Icon server bundle mode is set to local
+[nuxt:icon] ✔ Nuxt Icon discovered local-installed 2 collections: lucide, simple-icons
+✔ Vite client built in 27ms
+✔ Vite server built in 10ms
+[nitro] ✔ Nuxt Nitro server built in 599ms
+ℹ Vite server warmed up in 0ms
+ℹ Vite client warmed up in 2ms
