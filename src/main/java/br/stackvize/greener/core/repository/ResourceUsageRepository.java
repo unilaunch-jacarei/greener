@@ -3,7 +3,6 @@ package br.stackvize.greener.core.repository;
 import br.stackvize.greener.core.domain.ResourceUsage;
 import org.springframework.stereotype.Repository;
 
-import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.concurrent.ConcurrentHashMap;
@@ -25,6 +24,10 @@ public class ResourceUsageRepository {
         UUID id = UUID.randomUUID();
         store.put(id, resourceUsage);
         return id;
+    }
+
+    public void save(UUID id, ResourceUsage resourceUsage) {
+        store.put(id, resourceUsage);
     }
 
     public void deleteById(UUID id) {
